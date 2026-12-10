@@ -42,3 +42,50 @@
    28  df -i
    29  sudo pvs
    30  history >> commands.txt
+    1  git clone https://github.com/gokulnath-d2589/Linux1.git
+    2  cd Linux1
+    3  git ls-files
+    4  history
+    5  cat commands.txtx
+    6  cat commands.txt
+    7  git add commands.txt
+    8  git commit -m "update Linux"
+    9  git config --global user.name "gokulnath-d2589"
+   10  git config --global user.email "gokulnathdharmalingam2004@gmail.com"
+   11  git commit -m "update Linux"
+   12  git push
+   13  history
+   14  history > commands.txt
+   15  cat commands.txt
+   16  git add commands.txt
+   17  git commit -m "update Linux"
+   18  git push
+   19  sudo findmnt --verify --verbose
+   20  sudo mount -a
+   21  findmnt /data
+   22  cat /etc/fstab
+   23  df -h
+   24  sudo du -xhd1 /var
+   25  sudo find /var -xdev -type f -size +1G
+   26  sudo du -sh /var/log/*
+   27  sudo lsof +L1
+   28  df -i
+   29  sudo pvs
+   30  history >> commands.txt
+   31  git add commands.txt
+   32  git commit -m "Add latest"
+   33  git push
+   34  find /home -name "*.txt"
+   35  locate file.txt
+   36  grep "error" logfile.txt
+   37  head file1.txt
+   38  ls -l
+   39  chmod 755 script.sh
+   40  hostname
+   41  whoami
+   42  date
+   43  uptime
+   44  free -h
+   45  df -h
+   46  du -sh *
+   47  history >> commands.txt
