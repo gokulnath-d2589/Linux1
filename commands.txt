@@ -1,8 +1,54 @@
     1  git clone https://github.com/gokulnath-d2589/Linux1.git
     2  cd Linux1
-    3  git ls-files
-    4  cd ~/Linux1/networking
-    5  ls -l
-    6  history > commands.txt
-    7  cd ..
-    8  history > commands.txt
+    3  lsblk -f
+    4  df -Th
+    5  df -Th /data
+    6  mount -t nfs,nfs4
+    7  ping -c 4 192.168.1.10
+    8  showmount -e 192.168.1.10
+    9  sudo mkdir -p /mnt/shared
+   10  sudo mount -t nfs 192.168.1.10:/shared /mnt/shared
+   11  df -hT /mnt/shared
+   12  showmount -e 192.168.1.10
+   13  apt install nfs-common
+   14  sudo blkid /dev/sdb1
+   15  sudo mkdir -p /data
+   16  sudo mount /dev/sdb1 /data
+   17  mkdir commands1.txt
+   18  ls
+   19  git add commands1.txt
+   20  git config --global user.name "gokulnath-d2589"
+   21  git config --global user.email "gokulnathdharmalingam2004@gmail.com"
+   22  git commit -m "Save 10 dec work"
+   23  git config --global --list
+   24  git push
+   25  cat commands1.txt
+   26  touch commands1.txt
+   27  ls
+   28  git add commands1.txt
+   29  git config --global user.name "gokulnath-d2589"
+   30  git commit -m "Save 10 dec work"
+   31  git config --global --list
+   32  git push
+   33  git ls-files
+   34  git add commands.txt
+   35  git config --global user.name "gokulnath-d2589"
+   36  git config --global user.email "gokulnathdharmalingam2004@gmail.com"
+   37  git commit -m "Save all work"
+   38  git commit -m "Save dec 10 2026"
+   39  git config --global --list
+   40  git push
+   41  history
+   42  git log --oneline
+   43  git ls-files
+   44  git log --oneline
+   45  git remote -v
+   46  git status
+   47  git add commands.txt
+   48  git commit -m "Save all work"
+   49  git push
+   50  git log --oneline
+   51  git remote -v
+   52  git status
+   53  cd ~Linux1
+   54  history > commands.txt
