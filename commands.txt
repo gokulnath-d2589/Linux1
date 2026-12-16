@@ -85,3 +85,56 @@
    42  cp -r ~/linux-practice ~/Linux1/
    43  history > ~/Linux1/commands.txt
    44  history >> ~/Linux1/commands.txt
+    1  git clone https://github.com/gokulnath-d2589/Linux1.git
+    2  cd Linux1
+    3  sudo useradd -m user1
+    4  sudo useradd  user2
+    5  sudo useradd -m user3
+    6  id user1
+    7  id user2
+    8  id user3
+    9  ls /home
+   10  cat /etc/passwd
+   11  sudo passwd user1
+   12  sudo passwd -S user1
+   13  sudo passwd -e user1
+   14  sudo chage -l user1
+   15  sudo chage -M 90 user1
+   16  sudo chage -m 7 user1
+   17  sudo chage -W 7 user1
+   18  sudo usermod -l engineer1 user1
+   19  sudo usermod -d /home/engineer1 -m engineer1
+   20  sudo usermod -s /bin/bash engineer1
+   21  sudo usermod -c "Linux Engineer" engineer1
+   22  id engineer1
+   23  ls -ld /home/engineer1
+   24  sudo groupdel support
+   25  history >> commands.txt
+    1  git clone https://github.com/gokulnath-d2589/Linux1.git
+    2  cd Linux1
+    3  sudo useradd -m user1
+    4  sudo useradd  user2
+    5  sudo useradd -m user3
+    6  id user1
+    7  id user2
+    8  id user3
+    9  ls /home
+   10  cat /etc/passwd
+   11  sudo passwd user1
+   12  sudo passwd -S user1
+   13  sudo passwd -e user1
+   14  sudo chage -l user1
+   15  sudo chage -M 90 user1
+   16  sudo chage -m 7 user1
+   17  sudo chage -W 7 user1
+   18  sudo usermod -l engineer1 user1
+   19  sudo usermod -d /home/engineer1 -m engineer1
+   20  sudo usermod -s /bin/bash engineer1
+   21  sudo usermod -c "Linux Engineer" engineer1
+   22  id engineer1
+   23  ls -ld /home/engineer1
+   24  sudo groupdel support
+   25  history >> commands.txt
+   26  git add .
+   27  git commit -m "Linux practice update"
+   28  history >> commands.txt
