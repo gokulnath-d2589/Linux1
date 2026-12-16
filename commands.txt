@@ -1,150 +1,87 @@
     1  git clone https://github.com/gokulnath-d2589/Linux1.git
     2  cd Linux1
-    3  git ls-files
-    4  history
-    5  cat commands.txtx
-    6  cat commands.txt
-    7  git add commands.txt
-    8  git commit -m "update Linux"
-    9  git config --global user.name "gokulnath-d2589"
-   10  git config --global user.email "gokulnathdharmalingam2004@gmail.com"
-   11  git commit -m "update Linux"
-   12  git push
-   13  history
-   14  history > commands.txt
-    1  git clone https://github.com/gokulnath-d2589/Linux1.git
-    2  cd Linux1
-    3  git ls-files
-    4  history
-    5  cat commands.txtx
-    6  cat commands.txt
-    7  git add commands.txt
-    8  git commit -m "update Linux"
-    9  git config --global user.name "gokulnath-d2589"
-   10  git config --global user.email "gokulnathdharmalingam2004@gmail.com"
-   11  git commit -m "update Linux"
-   12  git push
-   13  history
-   14  history > commands.txt
-   15  cat commands.txt
-   16  git add commands.txt
-   17  git commit -m "update Linux"
-   18  git push
-   19  sudo findmnt --verify --verbose
-   20  sudo mount -a
-   21  findmnt /data
-   22  cat /etc/fstab
-   23  df -h
-   24  sudo du -xhd1 /var
-   25  sudo find /var -xdev -type f -size +1G
-   26  sudo du -sh /var/log/*
-   27  sudo lsof +L1
-   28  df -i
-   29  sudo pvs
-   30  history >> commands.txt
-    1  git clone https://github.com/gokulnath-d2589/Linux1.git
-    2  cd Linux1
-    3  git ls-files
-    4  history
-    5  cat commands.txtx
-    6  cat commands.txt
-    7  git add commands.txt
-    8  git commit -m "update Linux"
-    9  git config --global user.name "gokulnath-d2589"
-   10  git config --global user.email "gokulnathdharmalingam2004@gmail.com"
-   11  git commit -m "update Linux"
-   12  git push
-   13  history
-   14  history > commands.txt
-   15  cat commands.txt
-   16  git add commands.txt
-   17  git commit -m "update Linux"
-   18  git push
-   19  sudo findmnt --verify --verbose
-   20  sudo mount -a
-   21  findmnt /data
-   22  cat /etc/fstab
-   23  df -h
-   24  sudo du -xhd1 /var
-   25  sudo find /var -xdev -type f -size +1G
-   26  sudo du -sh /var/log/*
-   27  sudo lsof +L1
-   28  df -i
-   29  sudo pvs
-   30  history >> commands.txt
+    3  ls
+    4  mkdir -p ~/linux-practice
+    5  cd ~/linux-practice
+    6  touch file1.txt file2.txt file3.txt
+    7  mkdir testdir
+    8  ls -l
+    9  chmod 777 file1.txt
+   10  ls -l file1.txt
+   11  chmod 777 file1.txt
+   12  ls -l file1.txt
+   13  chmod 600 file3.txt
+   14  ls -l file3.txt
+   15  chmod u+x file1.txt
+   16  chmod o+r file1.txt
+   17  chmod o= file1.txt
+   18  chmod u=rw file1.txt
+   19  mkdir -p project/subdir
+   20  touch project/file1.txt
+   21  touch project/subdir/file2.txt
+   22  chmod -R 755 project
+   23  ls -lR project
+   24  find project -type d -exec chmod 755 {} +
+   25  ls
+   26  cd ..
+   27  cd Linux1
+   28  cd linux-pratice
+   29  ls
+   30  history > commands.txt
    31  git add commands.txt
-   32  git commit -m "Add latest"
+   32  git commit -m "Practice update"
    33  git push
-   34  find /home -name "*.txt"
-   35  locate file.txt
-   36  grep "error" logfile.txt
-   37  head file1.txt
-   38  ls -l
-   39  chmod 755 script.sh
-   40  hostname
-   41  whoami
-   42  date
-   43  uptime
-   44  free -h
-   45  df -h
-   46  du -sh *
-   47  history >> commands.txt
+   34  history >> commands.txt
+   35  cat commands.txt
+   36  history >> commands.txt
+   37  git add commands.txt
+   38  git commit -m "Practice update"
+   39  git add commands.txt
+   40  history >> commands.txt
+   41  git push
+   42  cp -r ~/linux-practice ~/Linux1/
+   43  history > ~/Linux1/commands.txt
     1  git clone https://github.com/gokulnath-d2589/Linux1.git
     2  cd Linux1
-    3  git ls-files
-    4  history
-    5  cat commands.txtx
-    6  cat commands.txt
-    7  git add commands.txt
-    8  git commit -m "update Linux"
-    9  git config --global user.name "gokulnath-d2589"
-   10  git config --global user.email "gokulnathdharmalingam2004@gmail.com"
-   11  git commit -m "update Linux"
-   12  git push
-   13  history
-   14  history > commands.txt
-   15  cat commands.txt
-   16  git add commands.txt
-   17  git commit -m "update Linux"
-   18  git push
-   19  sudo findmnt --verify --verbose
-   20  sudo mount -a
-   21  findmnt /data
-   22  cat /etc/fstab
-   23  df -h
-   24  sudo du -xhd1 /var
-   25  sudo find /var -xdev -type f -size +1G
-   26  sudo du -sh /var/log/*
-   27  sudo lsof +L1
-   28  df -i
-   29  sudo pvs
-   30  history >> commands.txt
+    3  ls
+    4  mkdir -p ~/linux-practice
+    5  cd ~/linux-practice
+    6  touch file1.txt file2.txt file3.txt
+    7  mkdir testdir
+    8  ls -l
+    9  chmod 777 file1.txt
+   10  ls -l file1.txt
+   11  chmod 777 file1.txt
+   12  ls -l file1.txt
+   13  chmod 600 file3.txt
+   14  ls -l file3.txt
+   15  chmod u+x file1.txt
+   16  chmod o+r file1.txt
+   17  chmod o= file1.txt
+   18  chmod u=rw file1.txt
+   19  mkdir -p project/subdir
+   20  touch project/file1.txt
+   21  touch project/subdir/file2.txt
+   22  chmod -R 755 project
+   23  ls -lR project
+   24  find project -type d -exec chmod 755 {} +
+   25  ls
+   26  cd ..
+   27  cd Linux1
+   28  cd linux-pratice
+   29  ls
+   30  history > commands.txt
    31  git add commands.txt
-   32  git commit -m "Add latest"
+   32  git commit -m "Practice update"
    33  git push
-   34  find /home -name "*.txt"
-   35  locate file.txt
-   36  grep "error" logfile.txt
-   37  head file1.txt
-   38  ls -l
-   39  chmod 755 script.sh
-   40  hostname
-   41  whoami
-   42  date
-   43  uptime
-   44  free -h
-   45  df -h
-   46  du -sh *
-   47  history >> commands.txt
-   48  git add commands.txt
-   49  git commit -m "Add linux commands"
-   50  git push
-   51  df -hT /app
-   52  top
-   53  kill -9 PID
-   54  ip a
-   55  ip route
-   56  ping google.com
-   57  netstat -tulnp
-   58  systemctl status ssh
-   59  history >> commands.txt
+   34  history >> commands.txt
+   35  cat commands.txt
+   36  history >> commands.txt
+   37  git add commands.txt
+   38  git commit -m "Practice update"
+   39  git add commands.txt
+   40  history >> commands.txt
+   41  git push
+   42  cp -r ~/linux-practice ~/Linux1/
+   43  history > ~/Linux1/commands.txt
+   44  history >> ~/Linux1/commands.txt
